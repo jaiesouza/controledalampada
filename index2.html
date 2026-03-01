@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lâmpada</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f4f4f4;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 200px;
+            margin: 20px 0;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin: 5px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .ligar {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .desligar {
+            background-color: #dc3545;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Controle da Lâmpada 💡</h1>
+
+    <img id="lampada" src="https://www.w3schools.com/js/pic_bulboff.gif" alt="Lâmpada">
+
+    <br>
+
+    <button class="ligar" onclick="ligar()">Ligar</button>
+    <button class="desligar" onclick="desligar()">Desligar</button>
+
+    <script>
+        function ligar() {
+            document.getElementById("lampada").src = 
+            "https://www.w3schools.com/js/pic_bulbon.gif";
+        }
+
+        function desligar() {
+            document.getElementById("lampada").src = 
+            "https://www.w3schools.com/js/pic_bulboff.gif";
+        }
+    </script>
+
+</body>
+</html>
